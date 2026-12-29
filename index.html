@@ -1,283 +1,136 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfólio de Vinícius Lemes dos Santos, desenvolvedor Full Stack com foco em Backend Java."
-    />
-    <title>Vinícius Lemes | Portfólio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="bg-glow bg-glow-1"></div>
-    <div class="bg-glow bg-glow-2"></div>
-    <div class="grid-overlay"></div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Vinícius Lemes: desenvolvimento backend, APIs, integrações, dados e projetos em equipe.">
+  <meta name="theme-color" content="#07090f">
+  <title>Vinícius Lemes | Backend, APIs e integrações</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Vinícius Lemes, início">VL</a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a><a href="#competencias">Competências</a><a href="#projetos">Projetos</a><a href="#formacao">Formação</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-secondary topbar-cta" href="#contato">Vamos conversar</a>
+  </header>
 
-    <header class="topbar">
-      <a class="brand" href="#hero">VL</a>
-      <nav class="nav">
-        <a href="#sobre">Sobre</a>
-        <a href="#competencias">Competências</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#formacao">Formação</a>
-        <a href="#contato">Contato</a>
-      </nav>
-      <a class="btn btn-secondary topbar-cta" href="mailto:vi.lemes86l@gmail.com">Vamos conversar</a>
-    </header>
-
-    <main>
-      <section class="hero" id="hero">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Backend Java • APIs REST • Sistemas corporativos</p>
-          <h1>
-            Vinícius Lemes dos Santos
-            <span>Desenvolvedor Full Stack com foco em Backend Java</span>
-          </h1>
-          <p class="hero-text">
-            Desenvolvo APIs escaláveis, integrações com banco de dados e regras de negócio para
-            sistemas corporativos com Java 21, Spring Boot, PostgreSQL, Docker e segurança com
-            Spring Security.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projetos">Ver projetos</a>
-            <a class="btn btn-secondary" href="https://linkedin.com/in/vinicius-lemes-dev" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="btn btn-secondary" href="https://github.com/viniilemes" target="_blank" rel="noreferrer">GitHub</a>
-          </div>
-          <div class="hero-metrics">
-            <article>
-              <strong>5+</strong>
-              <span>sistemas apresentados</span>
-            </article>
-            <article>
-              <strong>Java 21</strong>
-              <span>stack principal</span>
-            </article>
-            <article>
-              <strong>Corporativo</strong>
-              <span>foco em backend</span>
-            </article>
-          </div>
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Desenvolvimento backend • APIs • Integrações</p>
+        <h1>Vinícius Lemes dos Santos <span>Desenvolvedor backend em formação</span></h1>
+        <p class="hero-text">Construo projetos de software que conectam APIs, dados e regras de negócio. Trago uma visão prática de automação e processos para desenvolver soluções que façam sentido para as pessoas e para o negócio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projetos">Conheça meus projetos <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="https://github.com/viniilemes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/vinicius-lemes-dev" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
-
-        <aside class="hero-card reveal">
-          <div class="card-frame">
-            <p class="card-kicker">Perfil</p>
-            <h2>Pronto para ambientes que exigem consistência, segurança e regra de negócio clara.</h2>
-            <ul>
-              <li>APIs REST com paginação, filtros e documentação Swagger/OpenAPI</li>
-              <li>Autenticação JWT, autorização e tratamento global de exceções</li>
-              <li>Persistência com JPA/Hibernate, Flyway e PostgreSQL</li>
-              <li>Docker, Redis, RabbitMQ e testes com JUnit/Mockito</li>
-            </ul>
-          </div>
-        </aside>
-      </section>
-
-      <section class="section reveal" id="sobre">
-        <div class="section-heading">
-          <p>Sobre mim</p>
-          <h2>Um backend focado em entrega real, não só em teoria.</h2>
+        <div class="hero-metrics">
+          <article><strong>Backend</strong><span>APIs e sistemas</span></article>
+          <article><strong>Dados</strong><span>SQL e análise</span></article>
+          <article><strong>Automação</strong><span>Processos e integrações</span></article>
         </div>
-        <div class="about-grid">
-          <article class="panel">
-            <p>
-              Sou desenvolvedor Full Stack com foco em Backend Java, experiência prática em APIs
-              REST, integração com banco de dados e implementação de regras de negócio para
-              sistemas corporativos.
-            </p>
-          </article>
-          <article class="panel accent">
-            <p>
-              Tenho perfil analítico, adaptável e facilidade para atuar em equipes ágeis,
-              manutenção de sistemas e desenvolvimento de novas funcionalidades em ambientes com
-              alta exigência de confiabilidade.
-            </p>
-          </article>
+      </div>
+      <aside class="hero-card">
+        <div class="card-frame">
+          <p class="card-kicker">Um pouco sobre mim</p>
+          <h2>Tecnologia com olhar para o problema real.</h2>
+          <ul>
+            <li>Estudante de Desenvolvimento de Software Multiplataforma na FATEC Jacareí.</li>
+            <li>Estágio em dados na Ball Corporation, com automações, aplicações e suporte a usuários.</li>
+            <li>Projetos de portfólio em backend e projetos acadêmicos desenvolvidos em equipe.</li>
+            <li>Em busca de uma oportunidade de entrada em desenvolvimento de software.</li>
+          </ul>
         </div>
-      </section>
+      </aside>
+    </section>
 
-      <section class="section reveal" id="competencias">
-        <div class="section-heading">
-          <p>Competências</p>
-          <h2>Stack construída para produto corporativo.</h2>
-        </div>
-        <div class="skills-grid">
-          <span>Java 21</span>
-          <span>Spring Boot</span>
-          <span>Spring Security</span>
-          <span>JWT</span>
-          <span>APIs REST</span>
-          <span>JPA / Hibernate</span>
-          <span>PostgreSQL</span>
-          <span>Flyway</span>
-          <span>Docker / Docker Compose</span>
-          <span>Maven</span>
-          <span>Swagger / OpenAPI</span>
-          <span>JUnit / Mockito</span>
-          <span>Redis</span>
-          <span>RabbitMQ</span>
-          <span>Git / GitHub</span>
-          <span>Arquitetura em Camadas</span>
-          <span>Tratamento Global de Exceções</span>
-          <span>Paginação e Filtros</span>
-          <span>SQL</span>
-          <span>Testes Automatizados</span>
-        </div>
-      </section>
+    <section class="section" id="sobre">
+      <div class="section-heading"><p>Sobre mim</p><h2>Da análise de processos à construção de software.</h2></div>
+      <div class="about-grid">
+        <article class="panel"><h3>Experiência profissional</h3><p>Na Ball Corporation, atuo no estágio de dados com análise, automações e aplicações corporativas. Também participo de levantamento de requisitos, documentação e suporte a usuários.</p></article>
+        <article class="panel accent"><h3>Desenvolvimento e aprendizado</h3><p>Na FATEC e em projetos de portfólio, estudo e aplico APIs REST, bancos de dados e integração entre sistemas. Minha formação em Logística complementa minha visão de processos e problemas de negócio.</p></article>
+      </div>
+    </section>
 
-      <section class="section reveal" id="projetos">
-        <div class="section-heading">
-          <p>Projetos</p>
-          <h2>Portfólio com foco em sistemas de negócio.</h2>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card featured">
-            <div class="project-header">
-              <span>Sistema ERP Simplificado</span>
-              <small>Java + Spring Boot</small>
-            </div>
-            <p>
-              Projeto corporativo modular com integração entre estoque, vendas, financeiro e
-              clientes.
-            </p>
-            <ul>
-              <li>Controle de estoque e movimentações</li>
-              <li>Gestão de vendas e contas a receber</li>
-              <li>Dashboard financeiro via API</li>
-              <li>Atualização automática de saldo e estoque</li>
-            </ul>
-            <div class="tags">
-              <span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Swagger/OpenAPI</span>
-            </div>
-          </article>
+    <section class="section" id="competencias">
+      <div class="section-heading"><p>Competências</p><h2>Ferramentas para criar, integrar e aprender.</h2></div>
+      <div class="skill-groups">
+        <article class="skill-group"><h3>Backend e dados</h3><p>JavaScript · TypeScript · Node.js · Express · NestJS · APIs REST · SQL · PostgreSQL · Redis em projetos</p></article>
+        <article class="skill-group"><h3>Ferramentas e interfaces</h3><p>Git e GitHub · Docker · React · React Native / Expo · HTML e CSS</p></article>
+        <article class="skill-group"><h3>Dados e automação</h3><p>Power Apps · Power Automate · SharePoint · Power BI · Excel · Power Query · Snowflake</p></article>
+        <article class="skill-group"><h3>Em evolução</h3><p>Java · Spring Boot · Python · Testes · Arquitetura de software · Inglês técnico</p></article>
+      </div>
+    </section>
 
-          <article class="project-card">
-            <div class="project-header">
-              <span>Sistema Financeiro / Fluxo de Caixa</span>
-              <small>Java + Spring Boot</small>
-            </div>
-            <p>Sistema para gerenciamento financeiro com foco em consistência de dados e operações transacionais.</p>
-            <ul>
-              <li>Contas a pagar e receber</li>
-              <li>Parcelamentos automáticos</li>
-              <li>Importação CSV e exportação de relatórios</li>
-              <li>Controle de concorrência e validações financeiras</li>
-            </ul>
-            <div class="tags">
-              <span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Flyway</span><span>Docker</span>
-            </div>
-          </article>
+    <section class="section" id="projetos">
+      <div class="section-heading"><p>Projetos selecionados</p><h2>Ideias, código e colaboração.</h2><p class="section-intro">Uma seleção de projetos pessoais e acadêmicos. Acesse os repositórios para conhecer o código, as decisões e as limitações documentadas.</p></div>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-header"><h3>API Multi-Tenant</h3><small>Projeto de portfólio</small></div>
+          <p>API para um cenário logístico em que diferentes clientes compartilham a aplicação com seus próprios dados e perfis de acesso.</p>
+          <ul><li>Autenticação e permissões por perfil.</li><li>Entregas, usuários e indicadores no contexto de cada cliente.</li><li>Documentação de rotas e testes unitários no repositório.</li></ul>
+          <div class="tags"><span>NestJS</span><span>TypeScript</span><span>PostgreSQL</span><span>Docker</span></div>
+          <a class="project-link" href="https://github.com/viniilemes/api-multi-tenant-acesso-rigido" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório API Multi-Tenant no GitHub">Ver repositório <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-header"><h3>Webhook Hub</h3><small>Projeto de portfólio</small></div>
+          <p>Serviço de integração que recebe eventos e agenda notificações entre sistemas, com novas tentativas quando ocorre uma falha temporária.</p>
+          <ul><li>Fila de entregas, histórico e assinatura de mensagens.</li><li>Projeto demonstrativo para estudo local.</li></ul>
+          <div class="tags"><span>Node.js</span><span>Express</span><span>Redis</span><span>PostgreSQL</span></div>
+          <a class="project-link" href="https://github.com/viniilemes/webhook-hub" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório Webhook Hub no GitHub">Ver repositório <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-header"><h3>LogiPredict AI</h3><small>Projeto acadêmico em equipe</small></div>
+          <p>Projeto voltado à análise de processos logísticos e à previsão de atrasos em entregas no comércio eletrônico.</p>
+          <ul><li>Minha contribuição inclui status de pedidos, alterações de API, migrações e testes.</li></ul>
+          <div class="tags"><span>Logística</span><span>APIs</span><span>Dados</span><span>Trabalho em equipe</span></div>
+          <a class="project-link" href="https://github.com/hallwaytechgrupo/LogiPredictAI" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório LogiPredict AI no GitHub">Ver repositório <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-header"><h3>SkyHawk</h3><small>Projeto acadêmico em equipe</small></div>
+          <p>Aplicação web para visualização e comparação de informações de satélite, desenvolvida em contexto acadêmico com o INPE.</p>
+          <ul><li>Atuei como Scrum Master e contribuí com planejamento, documentação e configuração de testes.</li></ul>
+          <div class="tags"><span>Node.js</span><span>React</span><span>Dados geoespaciais</span><span>Scrum</span></div>
+          <a class="project-link" href="https://github.com/hallwaytechgrupo/SkyHawk" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório SkyHawk no GitHub">Ver repositório <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-header"><h3>NexDose</h3><small>Projeto acadêmico em equipe</small></div>
+          <p>Protótipo para apoio ao acompanhamento de medicamentos, integrando aplicativo mobile, backend e um dispositivo IoT.</p>
+          <ul><li>Contribuí com documentação, Docker e agendamento no backend.</li></ul>
+          <div class="tags"><span>Node.js</span><span>React Native</span><span>MQTT</span><span>IoT</span></div>
+          <a class="project-link" href="https://github.com/hallwaytechgrupo/NexDose/tree/subir-incrementacoes-locais" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório NexDose no GitHub">Ver repositório <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <a class="all-projects" href="https://github.com/viniilemes?tab=repositories" target="_blank" rel="noopener noreferrer">Explorar mais projetos no GitHub ↗</a>
+    </section>
 
-          <article class="project-card">
-            <div class="project-header">
-              <span>Sistema de Gestão de Ordens de Serviço</span>
-              <small>Java + Spring Boot</small>
-            </div>
-            <p>Aplicação backend para gerenciamento de ordens de serviço, clientes e técnicos.</p>
-            <ul>
-              <li>Histórico de movimentações e SLA automático</li>
-              <li>API REST com paginação e filtros dinâmicos</li>
-              <li>Controle de autenticação e autorização</li>
-              <li>Logs de auditoria e regras corporativas</li>
-            </ul>
-            <div class="tags">
-              <span>Spring Security</span><span>JWT</span><span>PostgreSQL</span><span>Docker</span>
-            </div>
-          </article>
+    <section class="section" id="formacao">
+      <div class="section-heading"><p>Formação</p><h2>Uma base técnica com visão de processos.</h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><span>FATEC Jacareí · em andamento</span><h3>Tecnólogo em Desenvolvimento de Software Multiplataforma</h3></article>
+        <article class="timeline-item"><span>ETEC</span><h3>Técnico em Logística</h3></article>
+      </div>
+    </section>
 
-          <article class="project-card">
-            <div class="project-header">
-              <span>Sistema de Controle Logístico</span>
-              <small>Java + Spring Boot</small>
-            </div>
-            <p>Sistema para rastreamento de entregas, controle operacional e processamento assíncrono.</p>
-            <ul>
-              <li>Processamento assíncrono com mensageria</li>
-              <li>Scheduler para atualização automática</li>
-              <li>Cache com Redis e notificações automáticas</li>
-            </ul>
-            <div class="tags">
-              <span>RabbitMQ</span><span>Redis</span><span>PostgreSQL</span><span>Spring Boot</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-header">
-              <span>Sistema de Agendamento Médico</span>
-              <small>Java + Spring Boot</small>
-            </div>
-            <p>Sistema de agendamento clínico com controle de agenda, usuários e permissões.</p>
-            <ul>
-              <li>Controle de conflitos de horário</li>
-              <li>Gestão de perfis e permissões</li>
-              <li>Validações temporais complexas</li>
-              <li>Envio de lembretes automáticos</li>
-            </ul>
-            <div class="tags">
-              <span>Spring Security</span><span>JWT</span><span>PostgreSQL</span><span>Java 21</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" id="formacao">
-        <div class="section-heading">
-          <p>Formação</p>
-          <h2>Base técnica e visão operacional.</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <span>Fatec</span>
-            <h3>Tecnólogo em Desenvolvimento de Software Multiplataforma</h3>
-          </article>
-          <article class="timeline-item">
-            <span>Etec</span>
-            <h3>Técnico em Logística</h3>
-          </article>
-        </div>
-      </section>
-
-      <section class="section reveal" id="diferenciais">
-        <div class="section-heading">
-          <p>Diferenciais</p>
-          <h2>O que eu entrego em projetos backend.</h2>
-        </div>
-        <div class="benefits-grid">
-          <article class="panel">APIs REST com foco em sistemas corporativos</article>
-          <article class="panel">Manutenção e evolução de aplicações backend</article>
-          <article class="panel">Java, Spring Boot e PostgreSQL na prática</article>
-          <article class="panel">Metodologias ágeis e versionamento Git/GitHub</article>
-          <article class="panel">Autenticação JWT e segurança com Spring Security</article>
-          <article class="panel">Docker e documentação técnica de APIs</article>
-        </div>
-      </section>
-
-      <section class="section contact-section reveal" id="contato">
-        <div>
-          <p>Contato</p>
-          <h2>Disponível para oportunidades em backend Java e desenvolvimento de sistemas.</h2>
-        </div>
-        <div class="contact-card">
-          <a href="mailto:vi.lemes86l@gmail.com">vi.lemes86l@gmail.com</a>
-          <a href="tel:+5512992571209">(12) 99257-1209</a>
-          <a href="https://linkedin.com/in/vinicius-lemes-dev" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/viniilemes" target="_blank" rel="noreferrer">GitHub</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p>Vinícius Lemes dos Santos • Backend Java • Jacareí - SP</p>
-    </footer>
-
-    <script src="script.js"></script>
-  </body>
+    <section class="section contact-section" id="contato">
+      <div><p>Vamos conversar?</p><h2>Aberto a oportunidades em desenvolvimento de software.</h2><p class="contact-note">Backend, sistemas, APIs e integrações. Será um prazer conversar sobre desafios e oportunidades.</p></div>
+      <div class="contact-card">
+        <a href="https://www.linkedin.com/in/vinicius-lemes-dev" target="_blank" rel="noopener noreferrer">LinkedIn <span>Conecte-se comigo ↗</span></a>
+        <a href="https://github.com/viniilemes" target="_blank" rel="noopener noreferrer">GitHub <span>Conheça meu código ↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><p>Vinícius Lemes dos Santos · Desenvolvimento backend · Jacareí, SP</p></footer>
+</body>
 </html>
